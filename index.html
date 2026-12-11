@@ -10,16 +10,16 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <!-- End Google Tag Manager -->
   <meta charset="UTF-8"/>
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Heta Kudanowski | Markkinointidata</title>
-  <meta name="description" content="Heta Kudanowski, B2B-markkinoinnin analytiikka ja strategia. Markkinointidata Studio."/>
+  <title>Heta Kudanowski | B2B Marketing &amp; Analytics</title>
+  <meta name="description" content="Heta Kudanowski, B2B-markkinoinnin analytiikka ja strategia. Verkostoidu LinkedIn:issä tai ota yhteyttä sähköpostilla."/>
   <link rel="canonical" href="https://markkinointidata.fi/"/>
   <meta property="og:type" content="website"/>
-  <meta property="og:title" content="Heta Kudanowski | Markkinointidata"/>
-  <meta property="og:description" content="B2B-markkinoinnin analytiikka ja strategia. Markkinointidata Studio."/>
+  <meta property="og:title" content="Heta Kudanowski | B2B Marketing &amp; Analytics"/>
+  <meta property="og:description" content="B2B-markkinoinnin analytiikka ja strategia. Verkostoidu tai ota yhteyttä."/>
   <meta property="og:url" content="https://markkinointidata.fi/"/>
   <meta property="og:image" content="https://markkinointidata.fi/linkedin-cover.png"/>
   <meta name="twitter:card" content="summary_large_image"/>
-  <meta name="twitter:title" content="Heta Kudanowski | Markkinointidata"/>
+  <meta name="twitter:title" content="Heta Kudanowski | B2B Marketing &amp; Analytics"/>
   <meta name="twitter:image" content="https://markkinointidata.fi/linkedin-cover.png"/>
   <link rel="icon" type="image/svg+xml" href="favicon.svg"/>
   <link rel="shortcut icon" href="favicon.svg"/>
@@ -28,20 +28,20 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
     :root {
       --cyan: #0DF5FF; --cyan-border: rgba(13,245,255,0.25); --cyan-dim: rgba(13,245,255,0.07);
-      --yellow: #FFD84D; --black: #0A0A0A; --dark2: #0a0a0a; --dark3: #131313;
-      --white: #ffffff; --grey: #888; --pink: #f65ef9; --paper: #F6F4EF;
+      --black: #0A0A0A; --dark3: #131313; --white: #ffffff; --grey: #888; --pink: #f65ef9; --paper: #F6F4EF;
     }
     html { scroll-behavior: smooth; }
     body { font-family: 'Poppins', sans-serif; background: var(--black); color: var(--white); overflow-x: hidden; min-height: 100vh; display: flex; flex-direction: column; }
     ::-webkit-scrollbar { width: 4px; } ::-webkit-scrollbar-track { background: #000; } ::-webkit-scrollbar-thumb { background: var(--cyan); border-radius: 2px; }
+
+    /* Nav */
     nav { position: fixed; top: 0; left: 0; right: 0; z-index: 100; display: flex; align-items: center; justify-content: space-between; padding: 20px 60px; background: rgba(0,0,0,0.9); backdrop-filter: blur(20px); border-bottom: 1px solid var(--cyan-border); }
     .nav-logo { display: flex; align-items: center; gap: 14px; text-decoration: none; }
     .nav-logo img { width: 36px; height: 36px; border-radius: 6px; object-fit: contain; }
     .nav-brand { font-size: 15px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--white); }
     .nav-links { display: flex; align-items: center; gap: 36px; list-style: none; }
     .nav-links a { font-size: 13px; font-weight: 500; letter-spacing: 0.06em; text-transform: uppercase; color: var(--grey); text-decoration: none; transition: color 0.2s; }
-    .nav-links a:hover { color: var(--cyan); }
-    .nav-links a.active { color: var(--cyan); }
+    .nav-links a:hover, .nav-links a.active { color: var(--cyan); }
     .nav-cta { padding: 10px 24px; border: 1.5px solid #f65ef9 !important; color: #f65ef9 !important; border-radius: 40px; font-size: 12px !important; font-weight: 700 !important; letter-spacing: 0.1em !important; transition: background 0.2s, color 0.2s !important; }
     .nav-cta:hover { background: #f65ef9 !important; color: #0a0a0a !important; border-color: transparent !important; }
     .hamburger { display: none; flex-direction: column; justify-content: center; align-items: center; gap: 5px; width: 40px; height: 40px; background: none; border: none; cursor: pointer; padding: 4px; }
@@ -54,59 +54,69 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     .mobile-menu a { font-size: 15px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: var(--grey); text-decoration: none; padding: 12px 16px; border-radius: 8px; transition: color 0.2s, background 0.2s; }
     .mobile-menu a:hover { color: var(--cyan); background: var(--cyan-dim); }
     .mobile-menu .nav-cta { margin-top: 8px; text-align: center; border-radius: 40px; color: #f65ef9 !important; border: 1.5px solid #f65ef9; }
-    .section-label { font-size: 11px; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase; color: var(--cyan); margin-bottom: 16px; display: inline-block; }
-    .section-title { font-size: clamp(32px, 4vw, 56px); font-weight: 900; line-height: 1.08; letter-spacing: -0.03em; }
-    .accent { color: var(--cyan); }
-    .reveal { opacity: 0; transform: translateY(30px); transition: opacity 0.6s ease, transform 0.6s ease; }
+
+    /* Shared */
+    .section-label { font-size: 11px; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase; color: var(--cyan); margin-bottom: 16px; display: block; }
+    .reveal { opacity: 0; transform: translateY(24px); transition: opacity 0.5s ease, transform 0.5s ease; }
     .reveal.visible { opacity: 1; transform: translateY(0); }
-    .btn-cta { display: inline-flex; align-items: center; gap: 8px; padding: 14px 28px; background: var(--cyan); color: #0a0a0a; font-family: 'Poppins', sans-serif; font-size: 13px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; border: 2.5px solid #0a0a0a; border-radius: 40px; text-decoration: none; cursor: pointer; box-shadow: 3px 4px 0 #0a0a0a; transition: transform 0.15s, box-shadow 0.15s; }
-    .btn-cta:hover { transform: translateY(2px); box-shadow: 1px 2px 0 #0a0a0a; }
-
-    /* Hero */
-    #hero { min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 120px 60px 80px; position: relative; overflow: hidden; }
-    #hero::before { content: ''; position: absolute; inset: 0; background-image: url('wave-tile-big.png'); background-size: 320px auto; background-repeat: repeat; opacity: 0.04; z-index: 0; pointer-events: none; }
-    .hero-inner { position: relative; z-index: 1; max-width: 900px; margin: 0 auto; display: grid; grid-template-columns: auto 1fr; gap: 72px; align-items: center; }
-    .hero-photo-wrap { flex-shrink: 0; }
-    .hero-photo { width: 260px; height: 260px; border-radius: 50%; object-fit: cover; object-position: center top; border: 3px solid var(--cyan-border); display: block; }
-    .hero-text { }
-    .hero-label { font-size: 11px; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase; color: var(--cyan); margin-bottom: 20px; display: block; }
-    #hero h1 { font-size: clamp(36px, 5vw, 68px); font-weight: 900; line-height: 1.05; letter-spacing: -0.03em; margin-bottom: 20px; }
-    #hero p.hero-desc { font-size: 17px; font-weight: 300; color: #999; line-height: 1.8; margin-bottom: 36px; max-width: 500px; }
-    .hero-links { display: flex; gap: 16px; flex-wrap: wrap; align-items: center; }
-    .hero-link-secondary { font-size: 13px; font-weight: 600; color: var(--grey); text-decoration: none; letter-spacing: 0.04em; border-bottom: 1px solid rgba(136,136,136,0.3); padding-bottom: 2px; transition: color 0.2s, border-color 0.2s; }
-    .hero-link-secondary:hover { color: var(--cyan); border-color: var(--cyan); }
-
-    /* Zigzag */
     .zz { width: 100%; height: 44px; display: block; overflow: hidden; }
     .zz-d2l { background: #0a0a0a; }
     .zz-l2d { background: var(--paper); }
     .zz-d2l::after { content: ''; display: block; height: 100%; background: var(--paper); clip-path: polygon(0 100%, 100% 0, 100% 100%); }
     .zz-l2d::after { content: ''; display: block; height: 100%; background: var(--black); clip-path: polygon(0 0, 100% 100%, 0 100%); }
 
+    /* Hero */
+    #hero { min-height: 100vh; display: flex; align-items: center; padding: 120px 80px 80px; position: relative; overflow: hidden; }
+    #hero::before { content: ''; position: absolute; inset: 0; background-image: url('wave-tile-big.png'); background-size: 320px auto; background-repeat: repeat; opacity: 0.04; z-index: 0; pointer-events: none; }
+    .hero-inner { position: relative; z-index: 1; max-width: 900px; margin: 0 auto; display: grid; grid-template-columns: auto 1fr; gap: 72px; align-items: center; width: 100%; }
+    .hero-photo { width: 240px; height: 240px; border-radius: 50%; object-fit: cover; object-position: center top; border: 2px solid var(--cyan-border); display: block; flex-shrink: 0; }
+    .hero-name { font-size: clamp(40px, 5.5vw, 72px); font-weight: 900; line-height: 1.0; letter-spacing: -0.03em; margin-bottom: 10px; }
+    .hero-title { font-size: 16px; font-weight: 400; color: var(--cyan); letter-spacing: 0.04em; margin-bottom: 24px; }
+    .hero-bio { font-size: 16px; font-weight: 300; color: #aaa; line-height: 1.8; max-width: 480px; margin-bottom: 36px; }
+    .hero-contacts { display: flex; gap: 12px; flex-wrap: wrap; }
+    .contact-pill { display: inline-flex; align-items: center; gap: 8px; padding: 10px 20px; border-radius: 40px; font-size: 13px; font-weight: 600; text-decoration: none; letter-spacing: 0.03em; transition: all 0.2s; }
+    .contact-pill-primary { background: var(--cyan); color: #0a0a0a; border: 2px solid #0a0a0a; box-shadow: 2px 3px 0 #0a0a0a; }
+    .contact-pill-primary:hover { transform: translateY(1px); box-shadow: 1px 2px 0 #0a0a0a; }
+    .contact-pill-secondary { background: transparent; color: var(--white); border: 1.5px solid rgba(255,255,255,0.15); }
+    .contact-pill-secondary:hover { border-color: var(--cyan); color: var(--cyan); }
+
     /* About */
-    #about { background: var(--paper); padding: 100px 80px; }
-    .about-inner { max-width: 900px; margin: 0 auto; display: grid; grid-template-columns: 1fr 1fr; gap: 56px; align-items: start; }
-    .about-left h2 { font-size: clamp(28px, 3.5vw, 48px); font-weight: 900; line-height: 1.1; letter-spacing: -0.03em; color: #0a0a0a; margin-bottom: 24px; }
-    .about-right p { font-size: 16px; font-weight: 300; color: #333; line-height: 1.9; margin-bottom: 20px; }
+    #about { background: var(--paper); padding: 90px 80px; }
+    .about-inner { max-width: 900px; margin: 0 auto; display: grid; grid-template-columns: 220px 1fr; gap: 64px; align-items: start; }
+    .about-left { }
+    .about-left h2 { font-size: 28px; font-weight: 900; color: #0a0a0a; line-height: 1.2; letter-spacing: -0.02em; }
+    .about-right p { font-size: 16px; font-weight: 300; color: #333; line-height: 1.9; margin-bottom: 18px; }
     .about-right p:last-child { margin-bottom: 0; }
 
-    /* Expertise */
-    #expertise { background: var(--black); padding: 100px 80px; }
-    .expertise-inner { max-width: 900px; margin: 0 auto; }
-    .expertise-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 24px; margin-top: 48px; }
-    .exp-card { background: var(--dark3); border: 1px solid rgba(255,255,255,0.06); border-radius: 10px; padding: 32px 28px; }
-    .exp-card h4 { font-size: 16px; font-weight: 700; color: var(--white); margin-bottom: 12px; }
-    .exp-card p { font-size: 14px; font-weight: 300; color: #888; line-height: 1.7; }
+    /* Experience */
+    #experience { background: var(--black); padding: 90px 80px; }
+    .experience-inner { max-width: 900px; margin: 0 auto; }
+    .exp-list { margin-top: 40px; display: flex; flex-direction: column; gap: 0; }
+    .exp-item { display: grid; grid-template-columns: 220px 1fr; gap: 40px; padding: 32px 0; border-top: 1px solid rgba(255,255,255,0.07); }
+    .exp-item:last-child { border-bottom: 1px solid rgba(255,255,255,0.07); }
+    .exp-meta { }
+    .exp-period { font-size: 12px; font-weight: 600; color: var(--cyan); letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 6px; }
+    .exp-company { font-size: 13px; font-weight: 300; color: #666; }
+    .exp-content h4 { font-size: 17px; font-weight: 700; color: var(--white); margin-bottom: 10px; }
+    .exp-content p { font-size: 14px; font-weight: 300; color: #888; line-height: 1.75; }
 
-    /* Contact */
-    #contact { background: var(--black); padding: 100px 80px; text-align: center; position: relative; overflow: hidden; }
-    #contact::before { content: ''; position: absolute; inset: 0; background-image: url('wave-tile-big.png'); background-size: 320px auto; background-repeat: repeat; opacity: 0.04; z-index: 0; pointer-events: none; }
-    .contact-inner { position: relative; z-index: 1; max-width: 600px; margin: 0 auto; }
-    #contact h2 { font-size: clamp(32px, 4vw, 52px); font-weight: 900; line-height: 1.1; letter-spacing: -0.03em; margin-bottom: 20px; }
-    #contact p { font-size: 17px; font-weight: 300; color: #888; line-height: 1.75; margin-bottom: 40px; }
+    /* Skills */
+    #skills { background: var(--paper); padding: 90px 80px; }
+    .skills-inner { max-width: 900px; margin: 0 auto; display: grid; grid-template-columns: 220px 1fr; gap: 64px; align-items: start; }
+    .skills-left h2 { font-size: 28px; font-weight: 900; color: #0a0a0a; line-height: 1.2; letter-spacing: -0.02em; }
+    .skills-groups { display: flex; flex-direction: column; gap: 28px; }
+    .skill-group h5 { font-size: 11px; font-weight: 700; letter-spacing: 0.15em; text-transform: uppercase; color: rgba(10,10,10,0.4); margin-bottom: 12px; }
+    .skill-tags { display: flex; flex-wrap: wrap; gap: 8px; }
+    .skill-tag { font-size: 13px; font-weight: 500; color: #0a0a0a; background: rgba(10,10,10,0.07); border: 1px solid rgba(10,10,10,0.1); border-radius: 6px; padding: 6px 14px; }
+
+    /* Connect */
+    #connect { background: var(--black); padding: 90px 80px; }
+    .connect-inner { max-width: 900px; margin: 0 auto; display: grid; grid-template-columns: 220px 1fr; gap: 64px; align-items: center; }
+    .connect-left h2 { font-size: 28px; font-weight: 900; line-height: 1.2; letter-spacing: -0.02em; }
+    .connect-right p { font-size: 16px; font-weight: 300; color: #888; line-height: 1.8; margin-bottom: 28px; }
 
     /* Footer */
-    footer { border-top: 1px solid rgba(13,245,255,0.08); padding: 32px 80px; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 16px; background: var(--black); }
+    footer { border-top: 1px solid rgba(13,245,255,0.08); padding: 28px 80px; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 16px; background: var(--black); }
     .footer-logo { display: flex; align-items: center; gap: 12px; text-decoration: none; }
     .footer-logo img { width: 28px; height: 28px; border-radius: 4px; object-fit: contain; }
     .footer-brand { font-size: 13px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--white); }
@@ -116,20 +126,19 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     .footer-links a:hover { color: var(--cyan); }
 
     @media (max-width: 1024px) {
-      .hero-inner { grid-template-columns: 1fr; gap: 40px; text-align: center; justify-items: center; }
-      .hero-desc { margin: 0 auto 36px; }
-      .hero-links { justify-content: center; }
-      .about-inner { grid-template-columns: 1fr; gap: 32px; }
-      .expertise-grid { grid-template-columns: 1fr 1fr; }
+      .hero-inner { grid-template-columns: 1fr; gap: 36px; justify-items: center; text-align: center; }
+      .hero-bio { margin: 0 auto 36px; }
+      .hero-contacts { justify-content: center; }
+      .about-inner, .skills-inner, .connect-inner { grid-template-columns: 1fr; gap: 32px; }
+      .exp-item { grid-template-columns: 1fr; gap: 8px; }
     }
     @media (max-width: 768px) {
       nav { padding: 16px 20px; }
       .nav-links { display: none; }
       .hamburger { display: flex; }
       #hero { padding: 120px 24px 60px; }
-      .hero-photo { width: 180px; height: 180px; }
-      #about, #expertise, #contact { padding: 60px 24px; }
-      .expertise-grid { grid-template-columns: 1fr; }
+      .hero-photo { width: 160px; height: 160px; }
+      #about, #experience, #skills, #connect { padding: 60px 24px; }
       footer { padding: 24px 20px; flex-direction: column; align-items: flex-start; }
     }
   </style>
@@ -153,7 +162,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     <span class="nav-brand">Markkinointidata</span>
   </a>
   <ul class="nav-links">
-    <li><a href="/" class="active">Minusta</a></li>
+    <li><a href="/" class="active">Heta Kudanowski</a></li>
     <li><a href="mailto:heta@markkinointidata.fi" class="nav-cta">Ota yhteyttä</a></li>
   </ul>
   <button class="hamburger" id="hamburger" aria-label="Menu">
@@ -161,76 +170,137 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   </button>
 </nav>
 <div class="mobile-menu" id="mobileMenu">
-  <a href="/" onclick="closeMobile()" style="color:var(--cyan)">Minusta</a>
+  <a href="/" onclick="closeMobile()" style="color:var(--cyan)">Heta Kudanowski</a>
   <a href="mailto:heta@markkinointidata.fi" class="nav-cta" onclick="closeMobile()">Ota yhteyttä</a>
 </div>
 <main>
+
 <section id="hero">
   <div class="hero-inner">
-    <div class="hero-photo-wrap">
-      <img src="heta-photo.jpeg" alt="Heta Kudanowski" class="hero-photo"/>
-    </div>
-    <div class="hero-text">
-      <span class="hero-label">Markkinointidata</span>
-      <h1>Heta<br/>Kudanowski</h1>
-      <p class="hero-desc">Sytyn siitä, kun pääsen operoimaan strategian ja analytiikan välimaastossa. Suunnittelen fiksusti, mutta myös käärin hihat ja tartun toimeen.</p>
-      <div class="hero-links">
-        <a href="mailto:heta@markkinointidata.fi" class="btn-cta">Ota yhteyttä &#x2192;</a>
-        <a href="https://linkedin.com/in/hetakudanowski" target="_blank" rel="noopener" class="hero-link-secondary">LinkedIn ↗</a>
+    <img src="heta-photo.jpeg" alt="Heta Kudanowski" class="hero-photo"/>
+    <div>
+      <p class="hero-name">Heta<br/>Kudanowski</p>
+      <p class="hero-title">B2B Marketing &amp; Analytics</p>
+      <p class="hero-bio">Sytyn siitä, kun pääsen operoimaan strategian ja analytiikan välimaastossa. Suunnittelen fiksusti, mutta myös käärin hihat ja tartun toimeen.</p>
+      <div class="hero-contacts">
+        <a href="https://linkedin.com/in/hetakudanowski" target="_blank" rel="noopener" class="contact-pill contact-pill-primary">LinkedIn ↗</a>
+        <a href="mailto:heta@markkinointidata.fi" class="contact-pill contact-pill-secondary">heta@markkinointidata.fi</a>
       </div>
     </div>
   </div>
 </section>
+
 <div class="zz zz-d2l" aria-hidden="true"></div>
+
 <section id="about">
   <div class="about-inner">
-    <div class="about-left">
-      <div class="section-label" style="color:rgba(10,10,10,0.45);">Tausta</div>
-      <h2>B2B-markkinointi<br/>strategisena<br/>kilpailuetuna.</h2>
+    <div class="about-left reveal">
+      <span class="section-label" style="color:rgba(10,10,10,0.4);">Lyhyesti</span>
+      <h2>Kuka olen.</h2>
     </div>
     <div class="about-right reveal">
-      <p>Hei, olen Heta Kudanowski, Markkinointidata Studion kehittäjä. Olen erikoistunut B2B-markkinoinnin analytiikkaan ja strategiaan, erityisesti siihen miten markkinointi kytketään liiketoiminnan mittareihin.</p>
+      <p>Hei, olen Heta. Olen erikoistunut B2B-markkinoinnin analytiikkaan ja strategiaan, erityisesti siihen miten markkinointi kytketään liiketoiminnan mittareihin.</p>
       <p>Uskon, että markkinoinnin arvo pitää pystyä osoittamaan euroissa eikä klikkauksissa. Pk-yrityksillä on harvoin resursseja raskaaseen data-analytiikkaan, mutta tarve ymmärtää mikä toimii on aivan sama kuin suuryrityksilläkin.</p>
-      <p>Rakennan Markkinointidata Studiota ratkaisemaan juuri tätä ongelmaa: tuomaan Marketing Mix Modeling pk-yritysten ulottuville kevyenä, automaattisena palveluna.</p>
     </div>
   </div>
 </section>
+
 <div class="zz zz-l2d" aria-hidden="true"></div>
-<section id="expertise">
-  <div class="expertise-inner">
-    <div class="section-label">Osaaminen</div>
-    <h2 class="section-title reveal">Mitä teen.</h2>
-    <div class="expertise-grid">
-      <div class="exp-card reveal">
-        <h4>B2B-markkinointistrategia</h4>
-        <p>Markkinoinnin suunnittelu niin, että se tukee myyntiä ja kasvua. Ei kampanjoita kampanjoiden vuoksi, vaan toimenpiteet, jotka tuottavat tulosta.</p>
+
+<section id="experience">
+  <div class="experience-inner">
+    <span class="section-label">Kokemus</span>
+    <div class="exp-list">
+      <div class="exp-item reveal">
+        <div class="exp-meta">
+          <p class="exp-period">2024 —</p>
+          <p class="exp-company">Markkinointidata</p>
+        </div>
+        <div class="exp-content">
+          <h4>Founder</h4>
+          <p>B2B-markkinoinnin analytiikka ja strategia suomalaisille pk-yrityksille. Marketing Mix Modeling, kasvustrategia, myynnin ja markkinoinnin yhteispeli.</p>
+        </div>
       </div>
-      <div class="exp-card reveal">
-        <h4>Marketing Analytics</h4>
-        <p>Datan hyödyntäminen päätöksenteossa. GA4, BigQuery, Marketing Mix Modeling. Markkinoinnin ROI näkyväksi johdon kielellä.</p>
-      </div>
-      <div class="exp-card reveal">
-        <h4>Markkinointidata Studio</h4>
-        <p>Rakennan SaaS-työkalua, joka tuo MMM-analytiikan pk-yritysten ulottuville. Automaattisesti, kuukausittain, ilman datatieteen osaamista.</p>
+      <div class="exp-item reveal">
+        <div class="exp-meta">
+          <p class="exp-period">Aiempi kokemus</p>
+          <p class="exp-company"></p>
+        </div>
+        <div class="exp-content">
+          <h4>B2B-markkinointi ja kasvu</h4>
+          <p>Vuosien kokemus B2B-markkinoinnin strategiasta, analytiikasta ja kasvun rakentamisesta. Olen työskennellyt myynnin ja markkinoinnin rajapinnassa, mittanut tuloksia ja rakentanut skaalautuvia prosesseja.</p>
+        </div>
       </div>
     </div>
   </div>
 </section>
+
 <div class="zz zz-d2l" aria-hidden="true"></div>
-<section id="contact">
-  <div class="contact-inner">
-    <h2 class="reveal">Otetaan<br/><span class="accent">yhteyttä.</span></h2>
-    <p class="reveal">Kiinnostaako B2B-markkinoinnin analytiikka, yhteistyö tai Markkinointidata Studio? Kirjoita.</p>
-    <a href="mailto:heta@markkinointidata.fi" class="btn-cta reveal">heta@markkinointidata.fi &#x2192;</a>
+
+<section id="skills">
+  <div class="skills-inner">
+    <div class="skills-left reveal">
+      <span class="section-label" style="color:rgba(10,10,10,0.4);">Osaaminen</span>
+      <h2>Mitä osaan.</h2>
+    </div>
+    <div class="skills-groups reveal">
+      <div class="skill-group">
+        <h5>Strategia</h5>
+        <div class="skill-tags">
+          <span class="skill-tag">B2B-markkinointistrategia</span>
+          <span class="skill-tag">Kasvustrategia</span>
+          <span class="skill-tag">Myynnin tuki</span>
+          <span class="skill-tag">Go-to-market</span>
+        </div>
+      </div>
+      <div class="skill-group">
+        <h5>Analytiikka</h5>
+        <div class="skill-tags">
+          <span class="skill-tag">Marketing Mix Modeling</span>
+          <span class="skill-tag">Google Analytics 4</span>
+          <span class="skill-tag">BigQuery</span>
+          <span class="skill-tag">Google Tag Manager</span>
+          <span class="skill-tag">PostHog</span>
+        </div>
+      </div>
+      <div class="skill-group">
+        <h5>Työkalut</h5>
+        <div class="skill-tags">
+          <span class="skill-tag">HubSpot</span>
+          <span class="skill-tag">Google Ads</span>
+          <span class="skill-tag">LinkedIn Ads</span>
+          <span class="skill-tag">Search Console</span>
+        </div>
+      </div>
+    </div>
   </div>
 </section>
+
+<div class="zz zz-l2d" aria-hidden="true"></div>
+
+<section id="connect">
+  <div class="connect-inner">
+    <div class="reveal">
+      <span class="section-label">Verkostoidu</span>
+      <h2>Otetaan<br/>yhteyttä.</h2>
+    </div>
+    <div class="reveal">
+      <p>Kiinnostaako B2B-markkinoinnin analytiikka, kasvustrategia tai yhteistyö? Löydät minut LinkedInistä tai kirjoita sähköpostia.</p>
+      <div style="display:flex;gap:12px;flex-wrap:wrap;">
+        <a href="https://linkedin.com/in/hetakudanowski" target="_blank" rel="noopener" class="contact-pill contact-pill-primary">LinkedIn ↗</a>
+        <a href="mailto:heta@markkinointidata.fi" class="contact-pill contact-pill-secondary">heta@markkinointidata.fi</a>
+      </div>
+    </div>
+  </div>
+</section>
+
 </main>
 <footer>
   <a href="/" class="footer-logo">
     <img src="logo-md-cyan.png" alt="Markkinointidata"/>
     <span class="footer-brand">Markkinointidata</span>
   </a>
-  <span class="footer-copy">&#169; 2026 Markkinointidata. Kaikki oikeudet pidätetään.</span>
+  <span class="footer-copy">&#169; 2026 Heta Kudanowski</span>
   <div class="footer-links">
     <a href="/tietosuoja.html">Tietosuoja</a>
     <a href="mailto:heta@markkinointidata.fi">heta@markkinointidata.fi</a>
