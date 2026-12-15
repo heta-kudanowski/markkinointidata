@@ -96,7 +96,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     .exp-item:last-child { border-bottom: 1px solid rgba(255,255,255,0.07); }
     .exp-meta { }
     .exp-period { font-size: 12px; font-weight: 600; color: var(--cyan); letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 6px; }
-    .exp-company { font-size: 13px; font-weight: 300; color: #666; }
+    .exp-company { font-size: 13px; font-weight: 600; color: var(--white); }
     .exp-content h4 { font-size: 17px; font-weight: 700; color: var(--white); margin-bottom: 10px; }
     .exp-content p { font-size: 14px; font-weight: 300; color: #888; line-height: 1.75; }
 
@@ -110,7 +110,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     .skill-tag { font-size: 13px; font-weight: 500; color: #0a0a0a; background: rgba(10,10,10,0.07); border: 1px solid rgba(10,10,10,0.1); border-radius: 6px; padding: 6px 14px; }
 
     /* Connect */
-    #connect { background: var(--black); padding: 90px 80px; }
+    #connect { background: var(--black); padding: 120px 80px; }
     .connect-inner { max-width: 900px; margin: 0 auto; display: grid; grid-template-columns: 220px 1fr; gap: 64px; align-items: center; }
     .connect-left h2 { font-size: 28px; font-weight: 900; line-height: 1.2; letter-spacing: -0.02em; }
     .connect-right p { font-size: 16px; font-weight: 300; color: #888; line-height: 1.8; margin-bottom: 28px; }
@@ -124,6 +124,25 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     .footer-links { display: flex; gap: 24px; flex-wrap: wrap; }
     .footer-links a { font-size: 12px; color: #555; text-decoration: none; transition: color 0.2s; }
     .footer-links a:hover { color: var(--cyan); }
+
+    /* Recommendations carousel */
+    #recommendations { background: var(--paper); padding: 90px 80px; }
+    .rec-inner { max-width: 760px; margin: 0 auto; }
+    .rec-carousel { position: relative; margin-top: 40px; overflow: hidden; }
+    .rec-track { display: flex; transition: transform 0.4s cubic-bezier(0.4,0,0.2,1); }
+    .rec-card { background: var(--white); border: 1px solid rgba(10,10,10,0.08); border-radius: 10px; padding: 36px 32px; display: flex; flex-direction: column; gap: 20px; min-width: 100%; box-sizing: border-box; }
+    .rec-quote { font-size: 15px; font-weight: 300; color: #333; line-height: 1.85; }
+    .rec-quote::before { content: '\201C'; font-size: 40px; font-weight: 900; color: #0DF5FF; line-height: 0; vertical-align: -16px; margin-right: 4px; }
+    .rec-author { border-top: 1px solid rgba(10,10,10,0.07); padding-top: 16px; }
+    .rec-name { font-size: 14px; font-weight: 700; color: #0a0a0a; }
+    .rec-role { font-size: 12px; font-weight: 300; color: #888; margin-top: 3px; line-height: 1.4; }
+    .rec-controls { display: flex; align-items: center; justify-content: space-between; margin-top: 24px; }
+    .rec-dots { display: flex; gap: 8px; }
+    .rec-dot { width: 8px; height: 8px; border-radius: 50%; background: rgba(10,10,10,0.18); border: none; cursor: pointer; padding: 0; transition: background 0.2s, transform 0.2s; }
+    .rec-dot.active { background: #0a0a0a; transform: scale(1.3); }
+    .rec-arrows { display: flex; gap: 10px; }
+    .rec-arrow { width: 40px; height: 40px; border-radius: 50%; border: 1.5px solid rgba(10,10,10,0.15); background: none; cursor: pointer; display: flex; align-items: center; justify-content: center; font-size: 16px; color: #0a0a0a; transition: border-color 0.2s, background 0.2s; }
+    .rec-arrow:hover { border-color: #0a0a0a; background: #0a0a0a; color: #fff; }
 
     @media (max-width: 1024px) {
       .hero-inner { grid-template-columns: 1fr; gap: 36px; justify-items: center; text-align: center; }
@@ -142,17 +161,6 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
       footer { padding: 24px 20px; flex-direction: column; align-items: flex-start; }
     }
   </style>
-<!-- PostHog -->
-<script>
-  !function(t,e){var o,n,p,r;e.__SV||(window.posthog=e,e._i=[],e.init=function(i,s,a){function g(t,e){var o=e.split(".");2==o.length&&(t=t[o[0]],e=o[1]),t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}}(p=t.createElement("script")).type="text/javascript",p.async=!0,p.src=s.api_host.replace(".i.posthog.com","-assets.i.posthog.com")+"/static/array.js",(r=t.getElementsByTagName("script")[0]).parentNode.insertBefore(p,r);var u=e;for(void 0!==a?u=e[a]=[]:a="posthog",u.people=u.people||[],u.toString=function(t){var e="posthog";return"posthog"!==a&&(e+="."+a),t||(e+=" (stub)"),e},u.people.toString=function(){return u.people.toString(1)+" (stub)"},o="capture identify alias people.set people.set_once set_config register register_once unregister opt_out_capturing has_opted_out_capturing opt_in_capturing reset isFeatureEnabled onFeatureFlags getFeatureFlag getFeatureFlagPayload reloadFeatureFlags group updateEarlyAccessFeatureEnrollment getEarlyAccessFeatures getActiveMatchingSurveys getSurveys getNextSurveyStep onSessionId setPersonPropertiesForFlags".split(" "),n=0;n<o.length;n++)g(u,o[n]);e._i.push([i,s,a])},e.__SV=1)}(document,window.posthog||[]);
-  posthog.init('phc_pVj95hTUNVWWML6jomoWSExUs2qY38vzKd4DeLT7gPpX', {
-    api_host: 'https://eu.i.posthog.com',
-    person_profiles: 'identified_only',
-    capture_pageview: false
-  });
-  posthog.capture('$pageview', { $current_url: window.location.href });
-</script>
-<!-- End PostHog -->
 </head>
 <body>
 <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-TB9GWPC4" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
@@ -222,22 +230,12 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     <div class="exp-list">
       <div class="exp-item reveal">
         <div class="exp-meta">
-          <p class="exp-period">2024–</p>
-          <p class="exp-company">Markkinointidata</p>
+          <p class="exp-period">2026–</p>
+          <p class="exp-company">Auntie</p>
         </div>
         <div class="exp-content">
-          <h4>Founder</h4>
-          <p>B2B-markkinoinnin analytiikkaa ja strategiasuunnittelua. Rakennan kasvustrategioita ja parempaa yhteispeliä myynnin ja markkinoinnin välille.</p>
-        </div>
-      </div>
-      <div class="exp-item reveal">
-        <div class="exp-meta">
-          <p class="exp-period">2022–</p>
-          <p class="exp-company">Gaasly (Reaktor Ecosystem)</p>
-        </div>
-        <div class="exp-content">
-          <h4>Growth Partner / Marketing Manager</h4>
-          <p>Project management, markkinointistrategiat, MarTech, Marcomms.</p>
+          <h4>B2B Marketing Specialist</h4>
+          <p>B2B-markkinointi kansainvälisessä ympäristössä.</p>
         </div>
       </div>
       <div class="exp-item reveal">
@@ -246,8 +244,18 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
           <p class="exp-company">Markkinointidata</p>
         </div>
         <div class="exp-content">
-          <h4>Senior Marketing Strategist</h4>
-          <p>Data ja analytiikka, MarTech, AI markkinoinnissa.</p>
+          <h4>Founder / Senior Marketing Strategist</h4>
+          <p>B2B-markkinoinnin analytiikkaa ja strategiasuunnittelua. Data ja analytiikka, MarTech, AI markkinoinnissa. Rakennan kasvustrategioita ja parempaa yhteispeliä myynnin ja markkinoinnin välille.</p>
+        </div>
+      </div>
+      <div class="exp-item reveal">
+        <div class="exp-meta">
+          <p class="exp-period">2022–2026</p>
+          <p class="exp-company">Gaasly (Reaktor Ecosystem)</p>
+        </div>
+        <div class="exp-content">
+          <h4>Growth Partner / Marketing Manager</h4>
+          <p>Project management, markkinointistrategiat, MarTech, Marcomms.</p>
         </div>
       </div>
       <div class="exp-item reveal">
@@ -280,6 +288,26 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
           <p>Kansainvälisten teknologiaprojektien koordinointi.</p>
         </div>
       </div>
+      <div class="exp-item reveal">
+        <div class="exp-meta">
+          <p class="exp-period">2017–2018</p>
+          <p class="exp-company">Lionbridge</p>
+        </div>
+        <div class="exp-content">
+          <h4>Project Operations Coordinator</h4>
+          <p>Tekoälyprojektien taloudellinen ja operatiivinen koordinointi kansainvälisessä ympäristössä.</p>
+        </div>
+      </div>
+      <div class="exp-item reveal">
+        <div class="exp-meta">
+          <p class="exp-period">2017</p>
+          <p class="exp-company">Valmet</p>
+        </div>
+        <div class="exp-content">
+          <h4>Project Coordinator</h4>
+          <p>Projektinhallinta ja kansainvälinen yhteistyö.</p>
+        </div>
+      </div>
     </div>
   </div>
 </section>
@@ -305,20 +333,35 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
       <div class="skill-group">
         <h5>Analytiikka</h5>
         <div class="skill-tags">
-          <span class="skill-tag">Marketing Mix Modeling</span>
           <span class="skill-tag">Google Analytics 4</span>
           <span class="skill-tag">BigQuery</span>
           <span class="skill-tag">Google Tag Manager</span>
-          <span class="skill-tag">PostHog</span>
+          <span class="skill-tag">Search Console</span>
+          <span class="skill-tag">Claude Dashboards</span>
+          <span class="skill-tag">Looker Studio</span>
+          <span class="skill-tag">Databox</span>
         </div>
       </div>
       <div class="skill-group">
         <h5>Työkalut</h5>
         <div class="skill-tags">
           <span class="skill-tag">HubSpot</span>
-          <span class="skill-tag">Google Ads</span>
-          <span class="skill-tag">LinkedIn Ads</span>
-          <span class="skill-tag">Search Console</span>
+          <span class="skill-tag">Leadfeeder</span>
+          <span class="skill-tag">Vainu</span>
+          <span class="skill-tag">Apollo</span>
+          <span class="skill-tag">Paid Ads</span>
+          <span class="skill-tag">Email Marketing</span>
+          <span class="skill-tag">Figma</span>
+        </div>
+      </div>
+      <div class="skill-group">
+        <h5>AI in Marketing</h5>
+        <div class="skill-tags">
+          <span class="skill-tag">Claude</span>
+          <span class="skill-tag">Automaatiot</span>
+          <span class="skill-tag">Skills</span>
+          <span class="skill-tag">Plugins</span>
+          <span class="skill-tag">Design Systems</span>
         </div>
       </div>
     </div>
@@ -356,6 +399,110 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 </section>
 
 <div class="zz zz-d2l" aria-hidden="true"></div>
+
+<section id="recommendations">
+  <div class="rec-inner">
+    <span class="section-label" style="color:rgba(10,10,10,0.4);">Suositukset</span>
+    <div class="rec-carousel" id="recCarousel">
+      <div class="rec-track" id="recTrack">
+
+        <div class="rec-card">
+          <p class="rec-quote">I have worked with Heta for a few months now and known her for several years. I think her knowhow around digital marketing and commercialisation of digital sales as well as understanding of analytics is very good and she is also able to talk about it on a level where a non-expert can understand the very complicated topic. I enjoy working with Heta due to her lets-do-this attitude and kind approach to things as well as the apparent professionalism of course.</p>
+          <div class="rec-author">
+            <p class="rec-name">Kira Sjöberg</p>
+            <p class="rec-role">AI Governance &amp; Ethics | AI Adoption | AI Strategy | GOODIN Academy</p>
+          </div>
+        </div>
+
+        <div class="rec-card">
+          <p class="rec-quote">It was great working with Heta! She has excellent knowledge of marketing analytics and digital marketing, combined with a great ability to turn ideas into action and see things through. Heta brought plenty of fresh ideas on how we could improve our marketing, and we had many valuable discussions along the way. I especially appreciate her proactive approach and positive mindset!</p>
+          <div class="rec-author">
+            <p class="rec-name">Sofia Rajala</p>
+            <p class="rec-role">Marketing, Sales &amp; Partner Coordinator | Business Student at Aalto University</p>
+          </div>
+        </div>
+
+        <div class="rec-card">
+          <p class="rec-quote">Heta and I worked together for several years, with me as Marketing Manager on the client side and Heta responsible for our B2B Google Ads campaigns while also supporting analytics and other technical tasks. Beyond her role, Heta brings a broad understanding of marketing and what drives results in a B2B setting. She consistently shared insights and ideas relevant to our business that helped us improve our digital marketing results. Heta is a pleasure to work with: she brings a positive, can-do attitude to everything and is always ready to pivot and test new things. I highly recommend Heta as a trusted B2B marketing partner.</p>
+          <div class="rec-author">
+            <p class="rec-name">Mikko Latva-Koivisto</p>
+            <p class="rec-role">Growth Marketing at Choicely</p>
+          </div>
+        </div>
+
+        <div class="rec-card">
+          <p class="rec-quote">Heta has wide knowledge in digital marketing, various tools and channels. From day one, she has been an important part of the team and has proactively taken responsibility over demanding projects. Heta has shining positive energy and her ability to learn new skills and to take on new challenges is truly admirable!</p>
+          <div class="rec-author">
+            <p class="rec-name">Laura Smith</p>
+            <p class="rec-role">Marketing Communications, Campaigns &amp; Content</p>
+          </div>
+        </div>
+
+        <div class="rec-card">
+          <p class="rec-quote">Heta is such a positive force of nature! She is easygoing but gets things done. Great addition to any team! No stress, just problemsolving and marketing. She knows how to make pivot charts.</p>
+          <div class="rec-author">
+            <p class="rec-name">Kaisa Tervahauta</p>
+            <p class="rec-role">Markkinointi, asiakkuudet ja liiketoiminnan kehitys B2B-asiantuntijayrityksissä</p>
+          </div>
+        </div>
+
+        <div class="rec-card">
+          <p class="rec-quote">Heta worked at StaffPoint's Mijas office as the local marketing person. She was a resourceful, visually talented and proactive marketer, who did great job in both multi-channel recruitment marketing and supporting sales. She had a very customer-oriented attitude and was always open to learn more about tools and concepts.</p>
+          <div class="rec-author">
+            <p class="rec-name">Mariliina Karppo</p>
+            <p class="rec-role">Communications Executive | Brands | Sustainability | Marketing | Strategy</p>
+          </div>
+        </div>
+
+        <div class="rec-card">
+          <p class="rec-quote">I was Heta's hiring manager at Lionbridge where she was placed in the role of Project Operations Co-Ordinator working on a program of projects involving an internationally recognised high value IT client. Heta is very personable and enthusiastic and I was impressed with her ability to quickly grasp new concepts whilst working in a very dynamic and change driven environment. Heta confidently asks intelligent questions and was a key contributor in developing a project finance forecasting solution. I would happily recommend Heta to any potential employer.</p>
+          <div class="rec-author">
+            <p class="rec-name">Darien Scott-Hill</p>
+            <p class="rec-role">IT Leader | Empowering Teams to Deliver Secure, Scalable, and Innovative Tech Solutions</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+    <div class="rec-controls">
+      <div class="rec-dots" id="recDots"></div>
+      <div class="rec-arrows">
+        <button class="rec-arrow" id="recPrev" aria-label="Edellinen">&#8592;</button>
+        <button class="rec-arrow" id="recNext" aria-label="Seuraava">&#8594;</button>
+      </div>
+    </div>
+  </div>
+</section>
+<script>
+(function(){
+  var track = document.getElementById('recTrack');
+  var dots = document.getElementById('recDots');
+  var prev = document.getElementById('recPrev');
+  var next = document.getElementById('recNext');
+  var cards = track.querySelectorAll('.rec-card');
+  var current = 0;
+  var total = cards.length;
+  cards.forEach(function(_,i){
+    var d = document.createElement('button');
+    d.className = 'rec-dot' + (i===0?' active':'');
+    d.setAttribute('aria-label','Suositus '+(i+1));
+    d.addEventListener('click',function(){ go(i); });
+    dots.appendChild(d);
+  });
+  function go(n){
+    current = (n + total) % total;
+    track.style.transform = 'translateX(-' + (current * 100) + '%)';
+    dots.querySelectorAll('.rec-dot').forEach(function(d,i){ d.className='rec-dot'+(i===current?' active':''); });
+  }
+  prev.addEventListener('click', function(){ go(current-1); });
+  next.addEventListener('click', function(){ go(current+1); });
+  var startX = 0;
+  track.addEventListener('touchstart',function(e){ startX=e.touches[0].clientX; },{passive:true});
+  track.addEventListener('touchend',function(e){ var dx=e.changedTouches[0].clientX-startX; if(Math.abs(dx)>40){ go(dx<0?current+1:current-1); } },{passive:true});
+})();
+</script>
+
+<div class="zz zz-l2d" aria-hidden="true"></div>
 
 <section id="connect">
   <div class="connect-inner">
